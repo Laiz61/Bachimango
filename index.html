@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BACHIMANGO 🥭 — COBAEM 03</title>
+
+  <!-- Ícono de pestaña -->
+  <link rel="icon" href="logo.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<header>
+  <div class="header-inner">
+    <div class="logo-nav">
+      <span class="logo-icon">🥭</span>
+      <span class="logo-text">BACHI<span>MANGO</span></span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" data-page="page-inicio" class="active">🏠 Inicio</a></li>
+        <li><a href="#" data-page="page-productos">🛒 Productos</a></li>
+        <li><a href="#" data-page="page-equipo">👥 Equipo</a></li>
+        <li><a href="#" data-page="page-capacitaciones">📚 Capacitaciones</a></li>
+        <li><a href="#contacto" onclick="showPage('page-inicio')" style="background:rgba(244,196,48,0.2)">📬 Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<!-- ═══════════════════════════ PÁGINA 1: INICIO ═══════════════════════════ -->
+<div id="page-inicio" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="floating-mangos">
+      <span class="fm">🥭</span><span class="fm">🌿</span>
+      <span class="fm">🍃</span><span class="fm">🥭</span><span class="fm">✨</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🌱 Proyecto Emprendedor · COBAEM Plantel 03</div>
+      <h1>Del árbol<br/>al producto,<br/><em>puro mango</em></h1>
+      <p>Estudiantes del COBAEM 03 transforman los mangos de su plantel en productos innovadores, nutritivos y deliciosos.</p>
+      <p style="margin-bottom:1rem; font-size:1.1rem; color:rgba(255,255,255,0.8);">
+        Hoy te presentamos: <strong style="color:#f4c430;" class="hero-typewriter">Mermelada de Mango 🍯</strong>
+      </p>
+      <div class="hero-btns">
+        <a href="#" class="btn btn-primary" data-page="page-productos" onclick="showPage('page-productos')">🥭 Ver Productos</a>
+        <a href="#" class="btn btn-outline" data-page="page-equipo" onclick="showPage('page-equipo')">👥 Nuestro Equipo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section stats-section" style="background:#fff; padding:3rem 2rem;">
+    <div class="section-inner">
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:2rem; text-align:center;">
+        <div class="animate-in">
+          <div style="font-size:2.8rem; font-weight:900; color:var(--mango-naranja);" data-count="5" data-suffix="+">&nbsp;</div>
+          <div style="color:#666; font-size:0.95rem; font-weight:600;">Productos innovadores</div>
+        </div>
+        <div class="animate-in">
+          <div style="font-size:2.8rem; font-weight:900; color:var(--verde-selva);" data-count="12" data-suffix="">&nbsp;</div>
+          <div style="color:#666; font-size:0.95rem; font-weight:600;">Estudiantes creadores</div>
+        </div>
+        <div class="animate-in">
+          <div style="font-size:2.8rem; font-weight:900; color:var(--mango-amarillo);" data-count="4" data-suffix="">&nbsp;</div>
+          <div style="color:#666; font-size:0.95rem; font-weight:600;">Capacitaciones TICs</div>
+        </div>
+        <div class="animate-in">
+          <div style="font-size:2.8rem; font-weight:900; color:var(--verde-claro);" data-count="100" data-suffix="%">&nbsp;</div>
+          <div style="color:#666; font-size:0.95rem; font-weight:600;">Producto artesanal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE de productos con JavaScript / Carrusel -->
+  <section id="productos-showcase">
+    <div class="showcase-title animate-in">
+      <div class="section-eyebrow">🥭 Productos Innovadores</div>
+      <h2>Lo que creamos con el mango del plantel</h2>
+      <p style="color:#666; margin-top:0.5rem;">Todos elaborados artesanalmente por los estudiantes de COBAEM 03</p>
+    </div>
+
+    <div class="section-inner">
+      <div id="productos-carousel" class="carousel-wrapper">
+        <div class="carousel-track">
+
+          <!-- Slide 1 -->
+          <div class="carousel-slide">
+            <div class="carousel-slide-img mango-drop">🍯</div>
+            <div class="carousel-slide-info">
+              <span class="product-tag">Mermelada Artesanal</span>
+              <h2>Mermelada de Mango</h2>
+              <p class="desc">Mermelada 100% natural elaborada con los mangos del plantel. Sin conservadores artificiales, endulzada con azúcar de caña y limón. Ideal para desayunos y postres.</p>
+              <ul style="list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+                <li style="background:#e8f5e9; color:#2d6a4f; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">✅ Sin conservadores</li>
+                <li style="background:#fff3cd; color:#856404; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🍯 100% natural</li>
+                <li style="background:#ffe0b2; color:#e65100; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🌱 Hecho a mano</li>
+              </ul>
+              <a href="#" class="btn btn-verde" onclick="showPage('page-productos')">Ver más detalles</a>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+            <div class="carousel-slide-img">🍬</div>
+            <div class="carousel-slide-info">
+              <span class="product-tag">Dulces Artesanales</span>
+              <h2>Gomitas de Mango</h2>
+              <p class="desc">Gomitas elaboradas con pulpa de mango fresco, grenetina y un toque de chile en polvo para los que gustan del sabor agridulce característico de México.</p>
+              <ul style="list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+                <li style="background:#e8f5e9; color:#2d6a4f; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🌶️ Con chile opcional</li>
+                <li style="background:#fff3cd; color:#856404; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🍬 Pulpa natural</li>
+                <li style="background:#f3e5f5; color:#6a1b9a; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">💜 Sin colorantes</li>
+              </ul>
+              <a href="#" class="btn btn-verde" onclick="showPage('page-productos')">Ver más detalles</a>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+            <div class="carousel-slide-img">🥤</div>
+            <div class="carousel-slide-info">
+              <span class="product-tag">Bebida Refrescante</span>
+              <h2>Agua Fresca de Mango</h2>
+              <p class="desc">Bebida refrescante preparada con pulpa de mango Ataulfo del plantel, agua purificada y azúcar natural. Perfecta para el calor de Morelos.</p>
+              <ul style="list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+                <li style="background:#e3f2fd; color:#0d47a1; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">💧 Hidratante</li>
+                <li style="background:#e8f5e9; color:#2d6a4f; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🥭 Mango Ataulfo</li>
+                <li style="background:#fff9c4; color:#f57f17; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">☀️ Refrescante</li>
+              </ul>
+              <a href="#" class="btn btn-verde" onclick="showPage('page-productos')">Ver más detalles</a>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-slide">
+            <div class="carousel-slide-img">🌶️</div>
+            <div class="carousel-slide-info">
+              <span class="product-tag">Botana Típica</span>
+              <h2>Mango Enchilado</h2>
+              <p class="desc">Rebanadas de mango fresco del plantel, marinadas con limón, chile en polvo y sal de colima. Una explosión de sabor mexicano en cada bocado.</p>
+              <ul style="list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+                <li style="background:#ffebee; color:#c62828; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🔥 Picante</li>
+                <li style="background:#fff3cd; color:#856404; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🍋 Con limón fresco</li>
+                <li style="background:#e8f5e9; color:#2d6a4f; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🌿 Tradicional</li>
+              </ul>
+              <a href="#" class="btn btn-verde" onclick="showPage('page-productos')">Ver más detalles</a>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="carousel-slide">
+            <div class="carousel-slide-img">🍶</div>
+            <div class="carousel-slide-info">
+              <span class="product-tag">Biopolimero a base del mango</span>
+              <h2>Biopolimero a base del mango</h2>
+              <p class="desc"> Material biodegradable elaborado a partir de los subproductos de esta fruta, como su semilla o cáscara..</p>
+              <ul style="list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+                <li style="background:#f3e5f5; color:#6a1b9a; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🍶 Macerado 30 días</li>
+                <li style="background:#e8f5e9; color:#2d6a4f; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">🌿 Especias naturales</li>
+                <li style="background:#fff3cd; color:#856404; padding:0.3rem 0.8rem; border-radius:50px; font-size:0.85rem; font-weight:700;">✨ Artesanal</li>
+              </ul>
+              <a href="#" class="btn btn-verde" onclick="showPage('page-productos')">Ver más detalles</a>
+            </div>
+          </div>
+
+        </div><!-- /carousel-track -->
+
+        <div class="carousel-nav">
+          <button class="carousel-btn btn-prev">◀</button>
+          <button class="carousel-btn btn-next">▶</button>
+        </div>
+        <div class="carousel-dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- MEDIA: VIDEO + GIF -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">🎬 Multimedia</div>
+        <h2>Ve y escucha nuestro proyecto</h2>
+        <p>Conoce más sobre BACHIMANGO en nuestros materiales audiovisuales</p>
+      </div>
+      <div class="media-grid">
+        <div class="media-card animate-in">
+          <h4>🎥 Video del Proyecto</h4>
+          <p style="color:#888; font-size:0.9rem; margin-bottom:1rem;">Presentación y elaboración de nuestros productos</p>
+          <video width="640" height="360" controls>
+            <source src="mangovideo.mp4" type="video/mp4">
+            <div style="background:linear-gradient(135deg,#1a472a,#52b788); border-radius:12px; height:220px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:1rem; color:white;">
+              <span style="font-size:4rem;">🎬</span>
+              <p style="font-weight:700; text-align:center;">Agregar video del proyecto aquí<br/><small style="font-weight:400; opacity:0.8;">Reemplazar con: &lt;video src="video.mp4" controls&gt;</small></p>
+            </div>
+          </video>
+        </div>
+        <div class="media-card animate-in" style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
+          <h4>🥭 Logo BACHIMANGO</h4>
+          <p style="color:#888; font-size:0.9rem; margin-bottom:1rem; text-align:center;">Nuestra identidad visual animada</p>
+          <div style="border-radius:16px; overflow:hidden; box-shadow:0 8px 32px rgba(0,0,0,0.15); display:flex; align-items:center; justify-content:center; background:#fff;">
+            <img
+              src="logo-bachimango.gif"
+              alt="Logo animado BACHIMANGO"
+              style="max-width:100%; height:auto; display:block;"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="section" style="background:#fff;">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">🎨 Identidad Visual</div>
+        <h2>Logos del Proyecto</h2>
+        <p>Diseñados por los estudiantes</p>
+      </div>
+      <div class="logos-strip">
+        <div class="logo-badge animate-in">
+          <img src="logo.png" width="150" height="150">
+          <div style="font-size:1.8rem; font-weight:900; color:var(--verde-selva); font-family:'Playfair Display',serif;">BACHIMANGO</div>
+          <span style="color:var(--mango-naranja); font-size:0.8rem;">Logo Principal</span>
+        </div>
+        <div class="logo-badge animate-in" style="background:var(--verde-selva);">
+          <img src="querico.jpeg" width="250" height="150">
+          <div style="font-size:1.4rem; font-weight:900; color:var(--mango-amarillo); font-family:'Playfair Display',serif;">COBAEM 03</div>
+          <span style="color:rgba(255,255,255,0.7); font-size:0.8rem;">Plantel Emprendedor</span>
+        </div>
+        <div class="logo-badge animate-in" style="background:linear-gradient(135deg,var(--mango-naranja),var(--mango-amarillo));">
+          <span class="logo-em">⭐</span>
+          <div style="font-size:1.3rem; font-weight:900; color:var(--verde-selva); font-family:'Playfair Display',serif;">100% Natural</div>
+          <span style="color:var(--verde-selva); font-size:0.8rem; opacity:0.8;">Sello de Calidad</span>
+        </div>
+        <div class="logo-badge animate-in">
+          <center><img src="bachimango.jpeg" width="500" height="300"></center>
+    
+          <span style="color:#aaa; font-size:0.8rem;">Logo de Diseño</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contacto-section" id="contacto">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">📬 Contáctanos</div>
+        <h2>¿Quieres nuestros productos?</h2>
+        <p>Escríbenos o visítanos en el Plantel 03 de COBAEM, Morelos</p>
+      </div>
+      <div class="contacto-grid">
+        <div class="contacto-item animate-in">
+          <div class="ci-icon">📧</div>
+          <h4>Correo Electrónico</h4>
+          <a href="mailto:bachimango.cobaem03@cobachmorelos.edu.mx">bachimango.cobaem03<br/>@cobachmorelos.edu.mx</a>
+        </div>
+        <div class="contacto-item animate-in">
+          <div class="ci-icon">📍</div>
+          <h4>Ubicación</h4>
+          <p>COBAEM Plantel 03<br/>Morelos, México</p>
+        </div>
+        <div class="contacto-item animate-in">
+          <div class="ci-icon">📱</div>
+          <h4>Redes Sociales</h4>
+          <p>@BachiMango.COBAEM03</p>
+        </div>
+        <div class="contacto-item animate-in">
+          <div class="ci-icon">🕐</div>
+          <h4>Horario</h4>
+          <p>Lun–Vie: 7:00 – 15:00 hrs<br/>Plantel escolar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-inicio -->
+
+
+<!-- ═══════════════════════════ PÁGINA 2: PRODUCTOS ═══════════════════════════ -->
+<div id="page-productos" class="page">
+
+  <section class="hero" style="min-height:45vh;">
+    <div class="hero-content">
+      <div class="hero-badge">🛒 Catálogo</div>
+      <h1 style="font-size:clamp(2rem,5vw,3.5rem);">Nuestros <em>Productos</em></h1>
+      <p>Todo lo que creamos con el mango del plantel</p>
+    </div>
+  </section>
+
+  <!-- GRID de productos -->
+  <section class="section" style="background:#fff;">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">🥭 Catálogo Completo</div>
+        <h2>Productos BACHIMANGO</h2>
+      </div>
+      <div class="products-grid">
+        <div class="product-card animate-in">
+          <div class="product-card-img">🍯</div>
+          <div class="product-card-body">
+            <span class="product-tag">Mermelada</span>
+            <h3>Mermelada de Mango</h3>
+            <p>Elaborada con pulpa fresca de mango Ataulfo. Sin conservadores. 250 g por frasco.</p>
+          </div>
+        </div>
+        <div class="product-card animate-in">
+          <div class="product-card-img">🍬</div>
+          <div class="product-card-body">
+            <span class="product-tag">Dulces</span>
+            <h3>Gomitas de Mango</h3>
+            <p>Gomitas artesanales con pulpa natural, disponibles con o sin chile en polvo. 50 g por bolsa.</p>
+          </div>
+        </div>
+        <div class="product-card animate-in">
+          <div class="product-card-img">🥤</div>
+          <div class="product-card-body">
+            <span class="product-tag">Bebida</span>
+            <h3>Agua Fresca de Mango</h3>
+            <p>Bebida natural de 500 ml elaborada con mango del plantel y agua purificada.</p>
+          </div>
+        </div>
+        <div class="product-card animate-in">
+          <div class="product-card-img">🌶️</div>
+          <div class="product-card-body">
+            <span class="product-tag">Botana</span>
+            <h3>Mango Enchilado</h3>
+            <p>Rebanadas de mango fresco con limón, chile y sal. Presentación de 200 g.</p>
+          </div>
+        </div>
+        <div class="product-card animate-in">
+          <div class="product-card-img">🍶</div>
+          <div class="product-card-body">
+            <span class="product-tag">Biopolimero</span>
+            <h3>Biopolimero a base de mango</h3>
+            <p>Material biodegradable y compostable diseñado para reemplazar los plásticos derivados del petróleo utilizando residuos agrícolas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+	<center><img src="Paletas_de_mango.png" alt="Paletas de mango" width="400" height="600">
+	<img src="frasco_de_chile_de_mango.png" alt="frasco de chile de mango" width="400" height="600">
+	<img src="BIOMANGO.png" alt="BIOMANGO" width="400" height="600"> </center>
+
+
+  <!-- TABLA DE NUTRIENTES -->
+  <section class="section nutrientes-section">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">🔬 Información Nutricional</div>
+        <h2>Tabla de Nutrientes del Mango</h2>
+        <p style="color:rgba(255,255,255,0.8);">Valores por cada 100 g de mango fresco Ataulfo (base de todos nuestros productos)</p>
+      </div>
+      <div class="tabla-wrapper animate-in">
+        <table class="nutrientes">
+          <thead>
+            <tr>
+              <th>Nutriente</th>
+              <th>Cantidad</th>
+              <th>% Valor Diario</th>
+              <th>Beneficio</th>
+              <th>Producto destacado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>🔥 Energía (Calorías)</td>
+              <td>60 kcal</td>
+              <td>3%</td>
+              <td>Fuente de energía natural</td>
+              <td>Agua Fresca</td>
+            </tr>
+            <tr>
+              <td>🍬 Carbohidratos</td>
+              <td>15 g</td>
+              <td>5%</td>
+              <td>Combustible para el cuerpo</td>
+              <td>Gomitas</td>
+            </tr>
+            <tr>
+              <td>🧬 Fibra Dietética</td>
+              <td>1.6 g</td>
+              <td>6%</td>
+              <td>Digestión saludable</td>
+              <td>Mermelada</td>
+            </tr>
+            <tr>
+              <td>💊 Vitamina C</td>
+              <td>36.4 mg</td>
+              <td>40%</td>
+              <td>Fortalece el sistema inmune</td>
+              <td>Mango Enchilado</td>
+            </tr>
+            <tr>
+              <td>🥕 Vitamina A</td>
+              <td>54 µg</td>
+              <td>6%</td>
+              <td>Visión y piel saludable</td>
+              <td>Mermelada</td>
+            </tr>
+            <tr>
+              <td>🫀 Potasio</td>
+              <td>168 mg</td>
+              <td>4%</td>
+              <td>Regulación cardíaca</td>
+              <td>Agua Fresca</td>
+            </tr>
+            <tr>
+              <td>🌟 Antioxidantes</td>
+              <td>Alto contenido</td>
+              <td>—</td>
+              <td>Previene el envejecimiento celular</td>
+              <td>Todos</td>
+            </tr>
+            <tr>
+              <td>⚖️ Peso del mango entero</td>
+              <td>200–400 g</td>
+              <td>—</td>
+              <td>Variedad Ataulfo del plantel</td>
+              <td>Todos</td>
+            </tr>
+            <tr>
+              <td>🎨 Características</td>
+              <td colspan="4">Color amarillo intenso, pulpa firme y sin fibra, aroma dulce tropical, sabor suave sin acidez excesiva</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-productos -->
+
+
+<!-- ═══════════════════════════ PÁGINA 3: EQUIPO ═══════════════════════════ -->
+<div id="page-equipo" class="page">
+
+  <section class="hero" style="min-height:45vh;">
+    <div class="hero-content">
+      <div class="hero-badge">👥 Creadores</div>
+      <h1 style="font-size:clamp(2rem,5vw,3.5rem);">El <em>equipo</em> detrás del mango</h1>
+      <p>Estudiantes de COBAEM Plantel 03 que hacen posible BACHIMANGO</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">🌟 Nuestros Creadores</div>
+        <h2>Conoce a los emprendedores</h2>
+        <p>Cada producto fue diseñado, elaborado y perfeccionado por estos estudiantes talentosos</p>
+      </div>
+      <div class="team-grid">
+        <!-- SUSTITUIR con los nombres, roles y fotos reales del equipo -->
+        <div class="team-card animate-in">
+          <div class="team-avatar">👩‍🔬</div>
+          <h4>Estudiante 1</h4>
+          <div class="role">Líder del proyecto</div>
+          <p>"Me encantó aprender a transformar los mangos del plantel en algo que todos quieren comprar."</p>
+        </div>
+        <div class="team-card animate-in">
+          <div class="team-avatar">👨‍🍳</div>
+          <h4>Estudiante 2</h4>
+          <div class="role">Chef / Elaboración</div>
+          <p>"El proceso de hacer la mermelada me enseñó sobre nutrición y conservación de alimentos."</p>
+        </div>
+        <div class="team-card animate-in">
+          <div class="team-avatar">👩‍💻</div>
+          <h4>Estudiante 3</h4>
+          <div class="role">Diseño & TICs</div>
+          <p>"Aprendí a usar herramientas digitales para crear la identidad visual de nuestra marca."</p>
+        </div>
+        <div class="team-card animate-in">
+          <div class="team-avatar">👨‍🎨</div>
+          <h4>Estudiante 4</h4>
+          <div class="role">Marketing</div>
+          <p>"Diseñé los logos y la presentación de los productos usando lo aprendido en capacitación."</p>
+        </div>
+        <div class="team-card animate-in">
+          <div class="team-avatar">👩‍🏫</div>
+          <h4>Docente Asesor/a</h4>
+          <div class="role">Asesor del Proyecto</div>
+          <p>"Ver a los estudiantes emprender con los recursos del plantel es lo que hace especial a COBAEM 03."</p>
+        </div>
+        <div class="team-card animate-in">
+          <div class="team-avatar">👨‍🌾</div>
+          <h4>Estudiante 5</h4>
+          <div class="role">Recolección & Selección</div>
+          <p>"Saber escoger el mango en su punto exacto de madurez es clave para la calidad del producto."</p>
+        </div>
+      </div>
+
+      <!-- Sección de entrevistas / citas -->
+      <div style="margin-top:4rem;" class="animate-in">
+        <div class="section-header">
+          <div class="section-eyebrow">💬 Voces del equipo</div>
+          <h2>¿Por qué eligieron el mango?</h2>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.5rem;">
+          <div style="background:white; border-radius:20px; padding:2rem; box-shadow:var(--sombra); border-top:4px solid var(--mango-amarillo);">
+            <p style="font-size:1.1rem; font-style:italic; color:#555; margin-bottom:1rem;">"Lo elegimos porque tenemos árboles de mango en el plantel que nadie aprovechaba. ¡Era un desperdicio! Ahora los transformamos en productos con valor."</p>
+            <div style="font-weight:700; color:var(--verde-selva);">— Equipo BACHIMANGO</div>
+          </div>
+          <div style="background:white; border-radius:20px; padding:2rem; box-shadow:var(--sombra); border-top:4px solid var(--verde-claro);">
+            <p style="font-size:1.1rem; font-style:italic; color:#555; margin-bottom:1rem;">"El mango Ataulfo de Morelos es de los mejores del país. Queríamos que la gente supiera que en nuestra escuela tenemos tesoros naturales."</p>
+            <div style="font-weight:700; color:var(--verde-selva);">— Equipo BACHIMANGO</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-equipo -->
+
+
+<!-- ═══════════════════════════ PÁGINA 4: CAPACITACIONES ═══════════════════════════ -->
+<div id="page-capacitaciones" class="page">
+
+  <section class="hero" style="min-height:45vh;">
+    <div class="hero-content">
+      <div class="hero-badge">📚 Capacitaciones TICs</div>
+      <h1 style="font-size:clamp(2rem,5vw,3.5rem);"><em>Saberes</em> que dan fruto</h1>
+      <p>Las capacitaciones que hicieron posible este proyecto emprendedor</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header animate-in">
+        <div class="section-eyebrow">⚙️ Formación Integral</div>
+        <h2>Capacitaciones y su aporte a BACHIMANGO</h2>
+        <p>Cada módulo de capacitación contribuyó de manera directa al desarrollo del proyecto</p>
+      </div>
+      <div class="cap-grid">
+        <div class="cap-card animate-in">
+          <div class="cap-icon">💻</div>
+          <h4>Desarrollo Web (HTML/CSS/JS)</h4>
+          <p>Aprendimos a estructurar páginas web, aplicar estilos visuales y crear interacciones con JavaScript. Resultado directo: esta página que estás viendo.</p>
+          <span class="cap-contrib">✅ Esta página web</span>
+        </div>
+        <div class="cap-card animate-in">
+          <div class="cap-icon">🎨</div>
+          <h4>Diseño Gráfico</h4>
+          <p>Herramientas de diseño digital para crear la identidad visual de BACHIMANGO: logos, etiquetas, paletas de color y material publicitario.</p>
+          <span class="cap-contrib">✅ Logos y etiquetas</span>
+        </div>
+        <div class="cap-card animate-in">
+          <div class="cap-icon">📹</div>
+          <h4>Producción de Contenido Digital</h4>
+          <p>Grabación y edición de videos del proceso de elaboración, entrevistas al equipo y materiales para redes sociales del proyecto.</p>
+          <span class="cap-contrib">✅ Videos y fotos</span>
+        </div>
+        <div class="cap-card animate-in">
+          <div class="cap-icon">📣</div>
+          <h4>Marketing Digital</h4>
+          <p>Estrategias para promover BACHIMANGO en redes sociales, manejo de publicaciones, copywriting y análisis de audiencia potencial.</p>
+          <span class="cap-contrib">✅ Redes sociales</span>
+        </div>
+      </div>
+
+      <!-- Línea de tiempo del proyecto -->
+      <div style="margin-top:4rem;" class="animate-in">
+        <div class="section-header">
+          <div class="section-eyebrow">📅 Cronología</div>
+          <h2>Proceso del Proyecto Emprendedor</h2>
+        </div>
+        <div style="position:relative; max-width:700px; margin:0 auto;">
+          <div style="position:absolute; left:24px; top:0; bottom:0; width:3px; background:linear-gradient(to bottom, var(--mango-amarillo), var(--verde-claro));"></div>
+          <div style="display:flex; flex-direction:column; gap:2rem; padding-left:70px;">
+            <div style="position:relative;">
+              <div style="position:absolute; left:-58px; top:6px; width:36px; height:36px; background:var(--mango-amarillo); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 4px 12px rgba(244,196,48,0.4);">🌱</div>
+              <h4 style="color:var(--verde-selva);">Identificación del recurso</h4>
+              <p style="color:#666; font-size:0.95rem;">Se detectaron los árboles de mango en el plantel como recurso natural sin aprovechar.</p>
+            </div>
+            <div style="position:relative;">
+              <div style="position:absolute; left:-58px; top:6px; width:36px; height:36px; background:var(--verde-claro); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 4px 12px rgba(82,183,136,0.4);">💡</div>
+              <h4 style="color:var(--verde-selva);">Lluvia de ideas de productos</h4>
+              <p style="color:#666; font-size:0.95rem;">El equipo propuso y evaluó 10+ ideas de productos. Se eligieron los 5 más viables.</p>
+            </div>
+            <div style="position:relative;">
+              <div style="position:absolute; left:-58px; top:6px; width:36px; height:36px; background:var(--mango-naranja); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 4px 12px rgba(232,116,12,0.4);">🧪</div>
+              <h4 style="color:var(--verde-selva);">Elaboración de prototipos</h4>
+              <p style="color:#666; font-size:0.95rem;">Pruebas de elaboración, ajuste de recetas y control de calidad de cada producto.</p>
+            </div>
+            <div style="position:relative;">
+              <div style="position:absolute; left:-58px; top:6px; width:36px; height:36px; background:var(--verde-selva); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 4px 12px rgba(26,71,42,0.4);">🎨</div>
+              <h4 style="color:var(--verde-selva);">Diseño de identidad visual</h4>
+              <p style="color:#666; font-size:0.95rem;">Creación de logos, etiquetas y presentación de marca con herramientas de diseño digital.</p>
+            </div>
+            <div style="position:relative;">
+              <div style="position:absolute; left:-58px; top:6px; width:36px; height:36px; background:var(--mango-amarillo); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 4px 12px rgba(244,196,48,0.4);">🌐</div>
+              <h4 style="color:var(--verde-selva);">Desarrollo del sitio web</h4>
+              <p style="color:#666; font-size:0.95rem;">Aplicando las capacitaciones de TICs para crear esta página web del proyecto.</p>
+            </div>
+            <div style="position:relative;">
+              <div style="position:absolute; left:-58px; top:6px; width:36px; height:36px; background:var(--mango-rojo); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 4px 12px rgba(192,57,43,0.4);">🚀</div>
+              <h4 style="color:var(--verde-selva);">Presentación del proyecto</h4>
+              <p style="color:#666; font-size:0.95rem;">Presentación final del proyecto emprendedor ante la comunidad escolar y evaluadores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-capacitaciones -->
+
+
+<!-- ═══════════════════════════ FOOTER (global) ═══════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.75rem;">
+          <span style="font-size:2rem;">🥭</span>
+          <span class="logo-text" style="color:var(--mango-amarillo);">BACHI<span style="color:white;">MANGO</span></span>
+        </div>
+        <p>Proyecto emprendedor del COBAEM Plantel 03. Productos artesanales elaborados con los mangos de nuestro plantel por y para los estudiantes.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Páginas</h5>
+        <ul>
+          <li><a href="#" onclick="showPage('page-inicio')">🏠 Inicio</a></li>
+          <li><a href="#" onclick="showPage('page-productos')">🛒 Productos</a></li>
+          <li><a href="#" onclick="showPage('page-equipo')">👥 Equipo</a></li>
+          <li><a href="#" onclick="showPage('page-capacitaciones')">📚 Capacitaciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="mailto:bachimango.cobaem03@cobachmorelos.edu.mx">📧 Correo</a></li>
+          <li><a href="#">📍 COBAEM Plantel 03</a></li>
+          <li><a href="#">📱 Redes Sociales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>🥭 BACHIMANGO © 2026 · COBAEM Plantel 03, Morelos · Proyecto Emprendedor TICs</p>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript externo -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
